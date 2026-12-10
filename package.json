@@ -1,0 +1,22 @@
+{
+  "name": "nfse-nacional-clinicas",
+  "version": "1.0.0",
+  "description": "Integração de servidor com a NFS-e Nacional para sistemas de clínicas.",
+  "author": "Juan Lourenço",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "nfse": "node src/cli.js"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "xml-crypto": "6.4.0"
+  }
+}

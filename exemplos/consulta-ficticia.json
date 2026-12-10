@@ -1,0 +1,28 @@
+{
+  "demonstracao": true,
+  "serie": "12000",
+  "numero": "1",
+  "competencia": "2026-12-01",
+  "prestador": {
+    "documento": "00000000000000",
+    "municipioIbge": "3550308"
+  },
+  "tomador": {
+    "documento": "00000000000",
+    "nome": "Tomador Fictício"
+  },
+  "servico": {
+    "municipioIbge": "3550308",
+    "cTribNac": "040101",
+    "descricao": "Consulta médica de demonstração",
+    "valor": "150.00"
+  },
+  "tributos": {
+    "opSimpNac": "3",
+    "regApTribSN": "1",
+    "regEspTrib": "0",
+    "tribISSQN": "1",
+    "tpRetISSQN": "1",
+    "pTotTribSN": "6.00"
+  }
+}

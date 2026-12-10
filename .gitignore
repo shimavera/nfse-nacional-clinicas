@@ -1,0 +1,14 @@
+node_modules/
+.env*
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.xml
+*.sqlite*
+*.log
+*.zip
+xsd/
+dados/
